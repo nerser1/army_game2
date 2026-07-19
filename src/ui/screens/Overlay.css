@@ -1,0 +1,61 @@
+.result-panel {
+  width: min(92vw, 380px);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.result-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.result-stars {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 32px;
+  animation: starsPop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+@keyframes starsPop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.result-rewards {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.result-title {
+  text-align: center;
+  font-size: 26px;
+  margin: 0;
+}
+
+.result-title.win {
+  color: var(--color-success);
+  text-shadow: 0 0 24px rgba(77, 255, 158, 0.4);
+}
+
+.result-title.lose {
+  color: var(--color-danger);
+  text-shadow: 0 0 24px rgba(255, 77, 77, 0.4);
+}
+
+.result-sub {
+  text-align: center;
+  color: var(--color-text-dim);
+  font-size: 13px;
+  margin: -8px 0 0;
+}

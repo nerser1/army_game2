@@ -1,0 +1,88 @@
+.screen-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.screen-header .title {
+  flex: 1;
+  font-size: 18px;
+  margin: 0;
+}
+
+.level-select-screen .level-grid {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 12px;
+}
+
+.level-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid var(--color-panel-border);
+  color: var(--color-text);
+  position: relative;
+  cursor: pointer;
+}
+
+.level-card.boss {
+  border-color: rgba(255, 209, 102, 0.5);
+  box-shadow: 0 0 24px rgba(255, 209, 102, 0.15);
+}
+
+.level-card.locked {
+  opacity: 0.5;
+}
+
+.level-number {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  background: linear-gradient(180deg, var(--color-red-glow), var(--color-red-core));
+  color: #1a0505;
+}
+
+.level-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.level-name {
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.level-desc {
+  font-size: 12px;
+  color: var(--color-text-dim);
+  margin-top: 2px;
+}
+
+.level-lock {
+  font-size: 18px;
+}
+
+.level-boss-tag {
+  position: absolute;
+  top: -8px;
+  right: 10px;
+  background: var(--color-gold);
+  color: #2a1c00;
+  font-size: 10px;
+  font-weight: 900;
+  padding: 3px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.06em;
+}
