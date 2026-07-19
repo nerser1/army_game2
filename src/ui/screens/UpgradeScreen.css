@@ -1,0 +1,85 @@
+.upgrade-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.upgrade-tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--color-panel-border);
+  background: rgba(22, 28, 48, 0.6);
+  color: var(--color-text-dim);
+  font-weight: 800;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.upgrade-tab.is-active {
+  color: #0b0e1a;
+  background: linear-gradient(180deg, #ffe08a, var(--color-gold));
+}
+
+.upgrade-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 12px;
+}
+
+.upgrade-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+}
+
+.upgrade-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.upgrade-card-name {
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.upgrade-card-level {
+  color: var(--color-text-dim);
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.upgrade-card-desc {
+  font-size: 12px;
+  color: var(--color-text-dim);
+  margin-top: 2px;
+}
+
+.upgrade-card-hint {
+  font-size: 11px;
+  color: var(--color-gold);
+  margin-top: 4px;
+}
+
+.upgrade-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(10, 13, 24, 0.65);
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.upgrade-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-blue-core), var(--color-blue-glow));
+}
+
+.upgrade-buy {
+  padding: 10px 14px;
+  font-size: 13px;
+  white-space: nowrap;
+}
